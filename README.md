@@ -1,9 +1,9 @@
 Code for [intro to React Navigation tutorial](https://hackernoon.com/getting-started-with-react-navigation-the-navigation-solution-for-react-native-ea3f4bd786a4).
 
-# Installation
+# cnn
 
-- `git clone https://github.com/spencercarli/getting-started-react-navigation.git`
-- `cd getting-started-react-navigation`
+- `git clone https://github.com/spencercarli/cnn.git`
+- `cd cnn`
 - `npm install`
 
 
@@ -14,4 +14,4 @@ Code for [intro to React Navigation tutorial](https://hackernoon.com/getting-sta
 
 ## Expo
 
-You can also run this using Expo - check out [this repo](https://github.com/ricbermo/getting-started-react-navigation-expo).
+You can also run this using Expo - check out [this repo](https://github.com/ricbermo/cnn-expo).
